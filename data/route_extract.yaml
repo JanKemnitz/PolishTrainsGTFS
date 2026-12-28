@@ -4,6 +4,9 @@ KS:
       select:
         - {name: 'ZSSK'}
         - {name: 'ESKO S7'}
+    - route_code: "S72"
+      select:
+        - {number: '44341'}
     - route_code: "S18"
       select:
       - {number: '40700'}
