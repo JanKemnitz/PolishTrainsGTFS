@@ -56,6 +56,7 @@
     - "PR_PM_R20"
   outbound_pairs:
     - [258458, 7500] # Gdańsk Śródmieście -> Gdańsk Główny
+    - [6122, 260711] # Gdańsk Osowa -> Gdynia Karwiny
     - [21808, 21816] # Iława Główna -> Iława Miasto
     - [4705, 263905] # Słupsk -> Słupsk Północny
     - [14407, 15560] # Piła Główna -> Piła Podlasie
